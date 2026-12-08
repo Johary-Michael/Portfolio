@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROBIARIMALALA Johary Michaël — Portfolio | Développeur &amp; Génie Logiciel</title>
+  <meta name="description" content="Portfolio de ROBIARIMALALA Johary Michaël, étudiant en L3 SIO à l'ESMIA Innovation. Développement web, Java, Spring Boot, Angular, React, Django, PHP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Accueil">
+        <span class="brand-mark">JM</span>
+        <span class="brand-text">Johary <strong>Michaël</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#apropos" class="nav-link">À propos</a>
+        <a href="#competences" class="nav-link">Compétences</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#formation" class="nav-link">Formation</a>
+        <a href="#langues" class="nav-link">Langues</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème" title="Mode sombre / clair">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a href="CV_ROBIARIMALALA_Johary_Michael.pdf" download class="btn btn-sm btn-gold">
+          CV (PDF)
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            Disponible pour un stage de 6 mois en Génie Logiciel
+          </div>
+          <h1 class="hero-title">
+            ROBIARIMALALA<br />
+            <span class="text-gold">Johary Michaël</span>
+          </h1>
+          <p class="hero-subtitle">
+            Étudiant en Licence 3 SIO &mdash; Développeur Full-Stack &amp; Conception de Systèmes d'Information
+          </p>
+          <p class="hero-desc">
+            Passionné par le développement logiciel et l'architecture applicative. Rigoureux et autonome,
+            je conçois des applications fiables avec Angular, React, Spring Boot, Django et PHP.
+          </p>
+          <div class="hero-cta">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="CV_ROBIARIMALALA_Johary_Michael.pdf" download class="btn btn-outline">Télécharger mon CV</a>
+            <a href="#contact" class="btn btn-ghost">Me contacter &rarr;</a>
+          </div>
+          <div class="hero-socials">
+            <a href="mailto:joharymichael9@gmail.com" class="social-pill" title="Email">
+              <span>✉</span> joharymichael9@gmail.com
+            </a>
+            <a href="https://github.com/johary-michael" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub">
+              <span>💻</span> GitHub
+            </a>
+            <a href="https://linkedin.com/in/johary-michael" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn">
+              <span>🔗</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/img/profile.png" alt="Photo de ROBIARIMALALA Johary Michaël" class="profile-img" />
+            </div>
+            <div class="profile-meta">
+              <div class="meta-item">
+                <span class="meta-value">L3 SIO</span>
+                <span class="meta-label">ESMIA Innovation</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-value">5+</span>
+                <span class="meta-label">Projets réalisés</span>
+              </div>
+              <div class="meta-divider"></div>
+              <div class="meta-item">
+                <span class="meta-value">6 mois</span>
+                <span class="meta-label">Stage recherché</span>
+              </div>
+            </div>
+            <p class="profile-location">📍 Maibahoaka, Antananarivo — Madagascar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Profil</span>
+          <h2 class="section-title">À propos de moi</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-text reveal">
+            <p>
+              Actuellement étudiant en <strong>3ᵉ année de Licence SIO (Services Informatiques aux Organisations)</strong>
+              à l'ESMIA Innovation (Antanimena), je me spécialise dans le développement logiciel et la conception de
+              systèmes d'information.
+            </p>
+            <p>
+              Au fil de mon parcours et de mes projets académiques, j'ai développé une solide maîtrise des architectures
+              web modernes (API REST avec Spring Boot, front-end Angular et React, applications Python/Django et PHP/MySQL)
+              ainsi que des méthodes d'analyse et de modélisation (UML, Merise, Design Patterns).
+            </p>
+            <p>
+              Rigoureux, autonome et doté d'un fort esprit d'équipe, je recherche un <strong>stage de 6 mois en génie logiciel</strong>
+              pour contribuer à la fiabilité de vos applications et renforcer mon expérience sur des projets concrets.
+            </p>
+          </div>
+
+          <div class="about-info-grid reveal">
+            <div class="info-tile">
+              <span class="info-icon">🎓</span>
+              <div>
+                <span class="info-label">Formation actuelle</span>
+                <strong class="info-value">Licence 3 SIO — ESMIA Innovation</strong>
+              </div>
+            </div>
+            <div class="info-tile">
+              <span class="info-icon">📍</span>
+              <div>
+                <span class="info-label">Localisation</span>
+                <strong class="info-value">Lot MA VII 8ter Maibahoaka, Antananarivo</strong>
+              </div>
+            </div>
+            <div class="info-tile">
+              <span class="info-icon">🎂</span>
+              <div>
+                <span class="info-label">Date de naissance</span>
+                <strong class="info-value">14 novembre 2006 (Malagasy)</strong>
+              </div>
+            </div>
+            <div class="info-tile">
+              <span class="info-icon">🎯</span>
+              <div>
+                <span class="info-label">Objectif</span>
+                <strong class="info-value">Stage de 6 mois en Génie Logiciel</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Savoir-faire</span>
+          <h2 class="section-title">Compétences Techniques</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon">{ }</span>
+              <h3>Langages</h3>
+            </div>
+            <div class="badges">
+              <span class="badge">Java</span>
+              <span class="badge">Python</span>
+              <span class="badge">PHP</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">SQL</span>
+              <span class="badge">HTML / CSS</span>
+              <span class="badge">Langage C</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon">⚡</span>
+              <h3>Frameworks &amp; Bibliothèques</h3>
+            </div>
+            <div class="badges">
+              <span class="badge badge-gold">Angular</span>
+              <span class="badge badge-gold">Spring Boot</span>
+              <span class="badge badge-gold">React</span>
+              <span class="badge badge-gold">Django</span>
+              <span class="badge">Laravel</span>
+              <span class="badge">JSP</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon">🗄️</span>
+              <h3>Bases de données</h3>
+            </div>
+            <div class="badges">
+              <span class="badge">MySQL</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">Modélisation SQL</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon">🛠️</span>
+              <h3>Outils &amp; Méthodes</h3>
+            </div>
+            <div class="badges">
+              <span class="badge">Git &amp; GitHub</span>
+              <span class="badge">Docker</span>
+              <span class="badge">VS Code</span>
+              <span class="badge">IntelliJ IDEA</span>
+              <span class="badge">Linux</span>
+              <span class="badge">UML</span>
+              <span class="badge">Merise</span>
+              <span class="badge">Design Patterns</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ACADÉMIQUES ========== -->
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Réalisations</span>
+          <h2 class="section-title">Projets Académiques</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter-btn active" data-filter="all">Tous (5)</button>
+          <button class="filter-btn" data-filter="spring">Angular &amp; Spring Boot</button>
+          <button class="filter-btn" data-filter="python">Python / Django</button>
+          <button class="filter-btn" data-filter="web">React / PHP</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="spring">
+            <div class="project-top">
+              <span class="project-type">Full-Stack · API REST</span>
+              <span class="project-icon">🅿️</span>
+            </div>
+            <h3 class="project-title">Gestion de Parking</h3>
+            <p class="project-desc">
+              Application de gestion des places, entrées/sorties et tarification de parking avec séparation front-end / back-end.
+            </p>
+            <div class="badges">
+              <span class="badge badge-gold">Angular</span>
+              <span class="badge badge-gold">Spring Boot</span>
+              <span class="badge">Java</span>
+              <span class="badge">API REST</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="spring">
+            <div class="project-top">
+              <span class="project-type">Full-Stack · API REST</span>
+              <span class="project-icon">🚕</span>
+            </div>
+            <h3 class="project-title">Gestion de Taxi</h3>
+            <p class="project-desc">
+              Plateforme de suivi des véhicules, chauffeurs et courses avec interface moderne et services back-end sécurisés.
+            </p>
+            <div class="badges">
+              <span class="badge badge-gold">Angular</span>
+              <span class="badge badge-gold">Spring Boot</span>
+              <span class="badge">Java</span>
+              <span class="badge">SQL</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="python">
+            <div class="project-top">
+              <span class="project-type">Application Web · Python</span>
+              <span class="project-icon">💊</span>
+            </div>
+            <h3 class="project-title">Gestion de Pharmacie</h3>
+            <p class="project-desc">
+              Application web de gestion des médicaments, stocks, ventes et alertes de péremption développée sous Django.
+            </p>
+            <div class="badges">
+              <span class="badge badge-gold">Django</span>
+              <span class="badge">Python</span>
+              <span class="badge">MySQL</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Full-Stack · Modélisation</span>
+              <span class="project-icon">🗳️</span>
+            </div>
+            <h3 class="project-title">Gestion de Vote de Projet</h3>
+            <p class="project-desc">
+              Système de vote et d'évaluation de projets étudiants conçu avec UML, interface dynamique React et back-end Java JSP.
+            </p>
+            <div class="badges">
+              <span class="badge badge-gold">React</span>
+              <span class="badge">JSP (Java)</span>
+              <span class="badge">UML</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Travail en groupe · Web</span>
+              <span class="project-icon">📢</span>
+            </div>
+            <h3 class="project-title">Plateforme de Petites Annonces entre Étudiants</h3>
+            <p class="project-desc">
+              Site collaboratif de publication et recherche d'annonces étudiantes conçu en équipe selon la méthode Merise.
+            </p>
+            <div class="badges">
+              <span class="badge badge-gold">PHP</span>
+              <span class="badge">HTML / CSS</span>
+              <span class="badge">Merise</span>
+              <span class="badge">MySQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMATION ========== -->
+    <section class="section section-alt" id="formation">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Parcours académique</span>
+          <h2 class="section-title">Formation</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <span class="timeline-date">2026 – Aujourd'hui</span>
+              <h3>L3 SIO — Services Informatiques aux Organisations</h3>
+              <p class="timeline-school">ESMIA Innovation, Antanimena</p>
+              <p class="timeline-details">
+                Angular, Spring Boot, Django, Laravel, Développement mobile Android, Design Patterns, Docker,
+                Intelligence Artificielle / Introduction au Machine Learning, SIG (Système d'Information Géographique), Cryptographie.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <span class="timeline-date">2025 – 2026</span>
+              <h3>L2 SIO — Services Informatiques aux Organisations</h3>
+              <p class="timeline-school">ESMIA Innovation, Antanimena · Mention Assez Bien</p>
+              <p class="timeline-details">
+                JavaScript, Python, POO avancée, JSP, Structures de données, UML, Bases de données relationnelles, Linux, Réseaux.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <span class="timeline-date">2024 – 2025</span>
+              <h3>L1 SIO — Services Informatiques aux Organisations</h3>
+              <p class="timeline-school">ESMIA Innovation, Mahamasina · Mention Assez Bien</p>
+              <p class="timeline-details">
+                Algorithmique, Langage C, PHP, POO Java, HTML/CSS, MySQL, MERISE.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <span class="timeline-date">2023 – 2024</span>
+              <h3>Baccalauréat — Série Scientifique (S)</h3>
+              <p class="timeline-school">Lycée Ambohidratrimo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LANGUES ========== -->
+    <section class="section" id="langues">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Communication</span>
+          <h2 class="section-title">Langues</h2>
+        </div>
+
+        <div class="languages-grid">
+          <div class="card lang-card reveal">
+            <div class="lang-top">
+              <strong>Malagasy</strong>
+              <span class="lang-level">Langue maternelle</span>
+            </div>
+            <div class="lang-bar"><span style="width: 100%"></span></div>
+          </div>
+
+          <div class="card lang-card reveal">
+            <div class="lang-top">
+              <strong>Français</strong>
+              <span class="lang-level">Intermédiaire avancé (B2)</span>
+            </div>
+            <div class="lang-bar"><span style="width: 82%"></span></div>
+          </div>
+
+          <div class="card lang-card reveal">
+            <div class="lang-top">
+              <strong>Anglais</strong>
+              <span class="lang-level">Intermédiaire (B1)</span>
+            </div>
+            <div class="lang-bar"><span style="width: 65%"></span></div>
+          </div>
+
+          <div class="card lang-card reveal">
+            <div class="lang-top">
+              <strong>Espagnol</strong>
+              <span class="lang-level">Élémentaire (A2)</span>
+            </div>
+            <div class="lang-bar"><span style="width: 40%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Échangeons</span>
+          <h2 class="section-title">Me Contacter</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="card contact-item">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <span class="info-label">Email</span>
+                <a href="mailto:joharymichael9@gmail.com" class="contact-link">joharymichael9@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="joharymichael9@gmail.com" title="Copier l'email">Copier</button>
+            </div>
+
+            <div class="card contact-item">
+              <span class="contact-icon">📱</span>
+              <div>
+                <span class="info-label">Téléphone</span>
+                <a href="tel:+261349688079" class="contact-link">034 96 880 79</a>
+              </div>
+              <button class="copy-btn" data-copy="0349688079" title="Copier le numéro">Copier</button>
+            </div>
+
+            <div class="card contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <span class="info-label">Adresse</span>
+                <span class="contact-link">Lot MA VII 8ter Maibahoaka, Antananarivo</span>
+              </div>
+            </div>
+
+            <div class="card contact-item">
+              <span class="contact-icon">🔗</span>
+              <div>
+                <span class="info-label">Réseaux</span>
+                <div class="contact-socials">
+                  <a href="https://linkedin.com/in/johary-michael" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <span>&bull;</span>
+                  <a href="https://github.com/johary-michael" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <h3>Envoyer un message</h3>
+            <div class="form-group">
+              <label for="name">Nom / Entreprise</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom ou entreprise" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Votre Email</label>
+              <input type="email" id="email" name="email" placeholder="exemple@entreprise.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Bonjour Johary, nous souhaitons vous proposer un entretien..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Envoyer par email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> ROBIARIMALALA Johary Michaël &mdash; Tous droits réservés.</p>
+      <a href="#hero" class="back-top" aria-label="Retour en haut">&uarr; Haut de page</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
