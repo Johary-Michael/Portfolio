@@ -873,6 +873,50 @@ img {
   border-color: var(--gold);
 }
 
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  display: inline-block;
+  vertical-align: -0.18em;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.info-icon,
+.contact-icon,
+.project-icon {
+  color: var(--gold);
+}
+
+.social-pill .icon,
+.profile-location .icon {
+  color: var(--gold);
+  margin-right: 4px;
+}
+
+.form-status {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  text-align: center;
+  min-height: 1.2em;
+}
+.form-status.success {
+  color: #22c55e;
+}
+.form-status.error {
+  color: #ef4444;
+}
+
 /* ============================================================
    FOOTER & TOAST
    ============================================================ */
