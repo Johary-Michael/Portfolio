@@ -102,25 +102,71 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // ===== Contact Form (mailto) =====
+  // ===== Contact Form (Direct Email via FormSubmit) =====
   const contactForm = document.getElementById("contactForm");
   if (contactForm) {
-    contactForm.addEventListener("submit", (e) => {
+    const submitBtn = document.getElementById("submitBtn");
+    const formStatus = document.getElementById("formStatus");
+
+    const setStatus = (text, type = "") => {
+      if (!formStatus) return;
+      formStatus.textContent = text;
+      formStatus.className = type ? `form-status ${type}` : "form-status";
+    };
+
+    contactForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const name = document.getElementById("name").value.trim();
-      const email = document.getElementById("email").value.trim();
       const message = document.getElementById("message").value.trim();
 
-      if (!name || !email || !message) {
+      if (!name || !message) {
         showToast("Veuillez remplir tous les champs.");
+        setStatus("Veuillez remplir tous les champs.", "error");
         return;
       }
 
-      const subject = encodeURIComponent(`[Portfolio] Message de ${name}`);
-      const body = encodeURIComponent(`Nom / Entreprise : ${name}\nEmail : ${email}\n\n${message}`);
-      window.location.href = `mailto:joharymichael9@gmail.com?subject=${subject}&body=${body}`;
-      showToast("Ouverture de votre client mail...");
-      contactForm.reset();
+      const originalBtnText = submitBtn ? submitBtn.textContent : "";
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Envoi en cours...";
+      }
+      setStatus("");
+
+      try {
+        const response = await fetch("https://formsubmit.co/ajax/joharymichael9@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            name,
+            message,
+            _subject: `[Portfolio] Message de ${name}`,
+            _template: "table",
+          }),
+        });
+
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok || (data.success !== true && data.success !== "true")) {
+          throw new Error(data.message || "Erreur lors de l'envoi.");
+        }
+
+        contactForm.reset();
+        showToast("Message envoyé avec succès !");
+        setStatus("Merci ! Votre message a bien été envoyé.", "success");
+      } catch (err) {
+        showToast("Échec de l'envoi. Réessayez ou écrivez à joharymichael9@gmail.com.");
+        setStatus(
+          "Impossible d'envoyer le message pour le moment. Vous pouvez écrire directement à joharymichael9@gmail.com.",
+          "error"
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
     });
   }
 
