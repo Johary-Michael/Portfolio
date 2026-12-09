@@ -1,7 +1,6 @@
 # Portfolio — ROBIARIMALALA Johary Michaël
 
-Portfolio personnel développé en **HTML5, CSS3 et JavaScript (Vanilla)**, prêt à être déployé sur **GitHub Pages**.
-
+Portfolio personnel développé en **HTML5, CSS3 et JavaScript (Vanilla)**.
 ## Structure du projet
 
 ```text
